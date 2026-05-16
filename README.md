@@ -99,5 +99,5 @@ streamlit run "interface run.py"
 
 ## 👤 Author
 
-**Your Name**  
-[GitHub](https://github.com/YOUR_USERNAME) • [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+**HIBA LAFKIR**  
+[GitHub]([https://github.com/YOUR_USERNAME](https://github.com/Hi22L)) • [LinkedIn]([https://linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/hiba-lafkir-20bb97331/))
